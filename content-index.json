@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:12:12.025Z",
+  "generatedAt": "2027-01-01T06:58:55.071Z",
   "source": {
     "owner": "pengikut-raja-capybara",
     "repo": "blog",
@@ -88,12 +88,16 @@
     },
     {
       "slug": "panduan-belajar-html",
-      "title": "panduan-belajar-html",
-      "description": "Baca artikel panduan-belajar-html di Pengikut Raja Capybara.",
-      "date": null,
-      "tags": [],
-      "image": null,
-      "author": null,
+      "title": "Panduan Lengkap Belajar HTML untuk Pemula: Fondasi Utama Web Development",
+      "description": "HTML sebenarnya adalah bahasa markup. Bahasa ini tidak digunakan untuk menulis logika atau melakukan perhitungan matematis, melainkan difungsikan sebagai kerangka dasar yang menyusun struktur dan tata letak konten di sebuah halaman web",
+      "date": "2026-04-09",
+      "tags": [
+        "Web",
+        "Teknologi",
+        "HTML"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/pengikut-raja-capybara/blog@content/public/images/bea6cd11-2c14-407a-ac96-933385dbfd4c.jpg",
+      "author": "Raja Capybara",
       "path": "content/posts/panduan-belajar-html.json",
       "url": "https://pengikut-raja-capybara.github.io/blog/panduan-belajar-html"
     },
